@@ -1,9 +1,9 @@
 # SPRINT 1 MEETING 1
-Type: Regular
-Date: Sunday, January 26 2025
-Format & Location: Online on Discord
-Called to order at 10:05
-Adjourned at 11:31
+* Type: Regular
+* Date: Sunday, January 26 2025
+* Format & Location: Online on Discord
+* Called to order at 10:05
+* Adjourned at 11:31
 
 ## Attendees
 Adam (Scrum master), Amanda (secretary), Annie, Asley, Tonny, Francesca
