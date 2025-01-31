@@ -17,6 +17,9 @@
 ## Call to Order
 The regular meeting on January 28, 2025, was called to order at 9:00 pm.
 
+## Approval of Previous Minutes
+Previous minutes were approved.
+
 ## Agenda Items
 ### 1. Team updates
 Backend:
