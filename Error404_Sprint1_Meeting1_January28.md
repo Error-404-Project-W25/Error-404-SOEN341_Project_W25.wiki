@@ -1,6 +1,7 @@
 # SPRINT 1 MEETING 2
 * Type: Regular
 * Date: Tuesday, January 28, 2025
+* Scheduled meeting time: 9:00 pm
 * Format & Location: Online on Discord
 
 ## Attendees
