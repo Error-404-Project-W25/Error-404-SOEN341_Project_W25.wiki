@@ -7,12 +7,12 @@
 ## Attendees
 | Present| Absent |
 | ------------------- | ---------- | 
-| Adam Purcell | | 
-| Amanda Yuen  | | 
+| Adam Purcell (Development) | | 
+| Amanda Yuen (Development)  | | 
 | Annie Nguyen Ly  (Scrum master) | | 
 | Asley Kate Antonio (Secretary) | | 
-| Tonny Zhao          | | 
-| Ysa Francesca Sison | | 
+| Tonny Zhao (Development)          | | 
+| Ysa Francesca Sison (Development) | | 
 
 
 ## Call to Order
