@@ -61,7 +61,8 @@ messages within my channel.”
 
 ### Subject 6: Specification verification with customer for sprint 2
 * Users can see other users from the same team.
-* User who creates the channel is the only one who can delete messages in that channel. * Admin cannot delete messages (their role is ‘member’).
+* User who creates the channel is the only one who can delete messages in that channel. 
+* Admin cannot delete messages (their role is ‘member’).
 * Creator (Admin) of the team can delete a channel and a team (server).
 
 ## Votes
