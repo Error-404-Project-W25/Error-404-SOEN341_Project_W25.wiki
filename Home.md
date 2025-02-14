@@ -6,6 +6,4 @@
 
 
 ***
-## Burndown Charts <br />
-[Sprint 1](https://docs.google.com/spreadsheets/d/17-Mb3SRCSJ6Q-C2Sb0od4iA8pek8bgLvNbuSTf7q2mU/edit?usp=drive_link)<br />
-[Sprint 2](https://docs.google.com/spreadsheets/d/1t55GUU3dND882yiVJwsuGgAUvUiy0q5QvCaQKl5Gu14/edit?usp=drive_link)
+[Burndown Charts](https://docs.google.com/spreadsheets/d/17-Mb3SRCSJ6Q-C2Sb0od4iA8pek8bgLvNbuSTf7q2mU/edit?usp=drive_link)
