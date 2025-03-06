@@ -61,9 +61,9 @@ None.
 Friday, March 7, 2025.
 
 ## Adjournment
-This meeting was adjourned at 10:37 am. (Tonny and Asley)
-This meeting was adjourned at 11:30 am. (Francesca and Amanda)
-This meeting was adjourned at 12:30 pm. (Annie and Adam)
+This meeting was adjourned at 10:37 am. (Tonny and Asley) <br />
+This meeting was adjourned at 11:30 am. (Francesca and Amanda) <br />
+This meeting was adjourned at 12:30 pm. (Annie and Adam) <br />
 
 
 ## Signature
