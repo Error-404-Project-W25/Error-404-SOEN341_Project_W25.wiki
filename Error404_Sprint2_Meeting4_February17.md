@@ -1,4 +1,4 @@
-# SPRINT 2 MEETING 3
+# SPRINT 2 MEETING 4
 * Type: Regular
 * Date: Monday, February 17th, 2025
 * Scheduled meeting time: 9:00 PM
