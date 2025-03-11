@@ -2,7 +2,8 @@
 
 ## Detailed Logs <br />
 [Sprint 1](https://docs.google.com/spreadsheets/d/1OCFlsXM3VApMSMH6LU4eluqf1D9bKrzuGuoFDD-_6Qg/edit?usp=drive_link)<br />
-[Sprint 2](https://docs.google.com/spreadsheets/d/1t55GUU3dND882yiVJwsuGgAUvUiy0q5QvCaQKl5Gu14/edit?usp=sharing)
+[Sprint 2](https://docs.google.com/spreadsheets/d/1t55GUU3dND882yiVJwsuGgAUvUiy0q5QvCaQKl5Gu14/edit?usp=sharing) <br />
+[Sprint 3] (https://docs.google.com/spreadsheets/d/1vmHlBlFOuT3HKm4ufmc6irs6HG5LGDdTpvoPdaY8zso/edit?gid=22851020#gid=22851020)
 
 
 ***
