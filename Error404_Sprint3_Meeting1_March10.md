@@ -88,7 +88,7 @@ None.
 None.
 
 ## Next Meeting
-TBD
+March 18th at 9:30 pm
 
 ## Adjournment
 This meeting was adjourned at 10:33 pm.
