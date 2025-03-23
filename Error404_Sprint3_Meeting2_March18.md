@@ -7,12 +7,12 @@
 ## Attendees
 | Present| Absent |
 | ------------------- | ---------- | 
-| Adam Purcell (Secretary)        | | 
+| Adam Purcell (Scrum master)        | | 
 | Amanda Yuen  (Development)       | | 
-| Annie Nguyen Ly (Development)     | | 
+| Annie Nguyen Ly (Secretary)     | | 
 | Asley Kate Antonio (Development)  | | 
 | Tonny Zhao (Development)          | | 
-| Ysa Francesca Sison (Scrum master) | Planned absence, team was notified in advance | 
+| Ysa Francesca Sison (Development) | Planned absence, team was notified in advance | 
 
 ## Call to Order
 The regular meeting on March 18, 2025, was called to order at 9:30 pm.
