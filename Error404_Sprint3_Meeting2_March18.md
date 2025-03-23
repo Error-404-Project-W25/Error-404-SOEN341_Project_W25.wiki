@@ -11,7 +11,7 @@
 | Amanda Yuen  (Development)       | | 
 | Annie Nguyen Ly (Secretary)     | | 
 | Asley Kate Antonio (Development)  | | 
-| Tonny Zhao (Development)          | | 
+| Tonny Zhao (Product Owner)          | | 
 | Ysa Francesca Sison (Development) | Planned absence, team was notified in advance | 
 
 ## Call to Order
