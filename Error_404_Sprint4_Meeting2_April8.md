@@ -1,4 +1,4 @@
-# SPRINT 4 MEETING 1
+# SPRINT 4 MEETING 2
 * Type: Regular
 * Date: Tuesday, April 8, 2025
 * Scheduled meeting time: 9:10 pm
