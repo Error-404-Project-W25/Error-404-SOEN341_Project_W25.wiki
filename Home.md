@@ -8,3 +8,6 @@
 
 ***
 [Burndown Charts](https://docs.google.com/spreadsheets/d/17-Mb3SRCSJ6Q-C2Sb0od4iA8pek8bgLvNbuSTf7q2mU/edit?usp=drive_link)
+
+***
+[Static Analysis & Code Quality Guidelines and Documentation](https://github.com/Error-404-Project-W25/Error-404-SOEN341_Project_W25/wiki/Static-Analysis-&-Code-Quality-Guidelines)
